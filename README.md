@@ -1,67 +1,77 @@
-# FiL SmartPad
+<p align="center">
+  <strong><a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip">Download for Windows</a></strong> &nbsp;·&nbsp; <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0">v1.1.0</a> &nbsp;·&nbsp; ZIP 15.5 MB &nbsp;·&nbsp; <a href="docs/ru.md">Русский</a>
+</p>
 
-**[Download for Windows · v1.1.0](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**  ·  [Release notes & SHA-256](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0)  ·  [На русском](#по-русски)
+![FiL SmartPad — touchpad control for Windows](docs/cover.jpg)
 
-Turn your laptop touchpad into a one-finger joystick. Hold still for a moment, slide in the direction you want, and keep your finger there. The pointer keeps moving until you lift your finger or return to the starting point.
+<p align="center">
+  <strong>Cross the screen with one small slide.</strong><br>
+  Hold one finger on your touchpad, slide it a little, then keep it still.<br>
+  The pointer keeps moving until you lift your finger or return to the start.
+</p>
 
-![FiL SmartPad showing the One-handed profile, joystick, auto-scroll and NumPad](home.png)
+## Try it in a minute
 
-## First minute
+1. **[Download the Windows ZIP](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, extract it and run `FiL-SmartPad.exe`. No installation or administrator privileges needed. The executable is unsigned. [Check the ZIP’s SHA-256](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
+2. Choose **One-handed** and click **Test gestures**. Rest one finger near the center for **350 ms**, then slide it about a fifth of the way across the pad. Watch the direction indicator. SmartPad holds back its commands during the test. Windows gestures still work.
+3. Press <kbd>Esc</kbd> and try it on the desktop. To scroll, lift your finger and start a new touch **on the right edge**. Slide down slightly and hold. Lift to stop.
 
-1. Extract the Windows ZIP and run **FiL-SmartPad.exe**. No installer or administrator privileges are required. The executable is unsigned.
-2. Select **One-handed** and click **Test gestures**. Hold one finger near the center for 350 ms, slide right and watch the direction indicator. SmartPad actions are off during the test. Windows gestures stay active.
-3. Press **Esc** to finish. Try the same movement on the desktop, then slide along the right edge to scroll.
-
-**Home → General settings → Display language** switches between English, Russian and Auto. Auto selects Russian when the Windows display language is Russian and English otherwise.
-
-## Make the touchpad yours
+## Set up the way you work
 
 | Touchpad map | Gesture tutorial |
-| --- | --- |
-| [![Pointer movement and a right-edge scrolling strip](map.png)](map.png) | [![Four-finger swipe tutorial](gestures.png)](gestures.png) |
-| Assign up to two strips per edge to scrolling, brightness or volume. | Practice three- and four-finger swipes and assign your own actions. |
+| :--- | :--- |
+| [![Touchpad map with the scrolling strip highlighted on the right](docs/map.png)](docs/map.png) | [![Four-finger swipe with a step-by-step guide](docs/gestures.png)](docs/gestures.png) |
+| Place up to two strips on each edge. Use them for scrolling, volume or brightness. | Practice three- and four-finger swipes before assigning them to actions. |
 
-Set a profile for each app, hold a corner to trigger a shortcut, or use the floating widget to pause, change speed and open NumPad.
+**Reading a long document?** Choose **Reading** for slower scrolling and a wider target along the right edge. Hold the top-left or bottom-left corner to jump to the beginning or end in supported apps.
 
-![Floating SmartPad widget](widget.png)
+**Working in a spreadsheet?** Select a cell, press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> and use the touchpad as a number pad. Bind profiles to apps to switch automatically.
+
+**Watching a video?** The **Media** profile puts brightness on the left and volume on the right. Keep the floating widget nearby to pause SmartPad or switch profiles.
+
+<p align="center"><img src="docs/widget.png" width="360" alt="Floating widget with pause, pointer, scrolling and NumPad controls"></p>
+
+<details>
+<summary><strong>See the control panel and change the language</strong></summary>
+
+![FiL SmartPad home screen with the One-handed profile](docs/home.png)
+
+Open **Home → General settings → Display language**. Choose English, Русский or Auto. Auto selects Russian when the Windows display language is Russian and English otherwise.
+
+</details>
+
+<details>
+<summary><strong>Shortcuts, pause and updates</strong></summary>
 
 | Default shortcut | Action |
 | --- | --- |
-| **Ctrl + Alt + F10** | Pause or resume SmartPad |
-| **Ctrl + Alt + N** | Open NumPad for the focused field |
-| **Ctrl + Alt + D** | Toggle drag lock when enabled |
-| **Esc** | Close NumPad or release a locked drag |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F10</kbd> | Pause or resume SmartPad |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd> | Toggle NumPad for the active field |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd> | Toggle drag lock when enabled |
+| <kbd>Esc</kbd> | Close NumPad or release a locked drag |
 
-Closing the window keeps SmartPad running. To quit or update, choose **Exit** from its tray menu.
+If another app uses a shortcut, try the widget or tray menu. Closing the window keeps SmartPad running. Before updating, choose **Exit** from the tray menu, then run the new version.
 
-## Compatibility and privacy
+</details>
 
-- Windows with .NET Framework 4.8 and a touchpad that reports contact coordinates through Raw Input. Check **Test gestures** to see whether your hardware reports touches.
-- Brightness control requires a compatible built-in display. External mouse detection for auto-pause requires Windows 11 24H2 or later.
-- SmartPad runs locally. Profiles and preferences are stored in `%LOCALAPPDATA%\FiL\SmartPad`. Optional typing protection detects keyboard activity to ignore accidental touches. SmartPad does not log typed text or touch coordinates.
+<details>
+<summary><strong>Will it work on my laptop?</strong></summary>
 
----
+SmartPad runs on Windows with .NET Framework 4.8. Touch gestures need a touchpad that reports contact coordinates through Raw Input. If **Test gestures** shows no contacts, you can still use the on-screen NumPad and drag lock.
 
-## По-русски
+Brightness control requires a compatible built-in display. Auto-pause with an external mouse requires Windows 11 24H2 or later. Windows may also respond to a gesture. If two actions fire, change one of the assignments.
 
-**[Скачать FiL SmartPad 1.1.0 для Windows](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**
+</details>
 
-Управляйте курсором одним пальцем без повторных взмахов. Назначайте краям тачпада прокрутку, громкость и яркость, а углам и жестам — быстрые команды. Для каждой программы можно выбрать свой профиль.
+<details>
+<summary><strong>Privacy and local settings</strong></summary>
 
-![Главная страница SmartPad с профилем «Одной рукой»](home-ru.png)
+SmartPad works offline. Profiles and settings history are stored in `%LOCALAPPDATA%\FiL\SmartPad`. History can include app names from profile rules. Optional typing protection detects keyboard activity to ignore accidental touches. SmartPad does not log typed text or touch coordinates.
 
-1. Распакуйте ZIP и запустите **FiL-SmartPad.exe**. Установка и права администратора не нужны. У EXE нет цифровой подписи.
-2. Выберите **«Одной рукой» → «Проверить жесты»**. Задержите палец в центре на 350 мс, сдвиньте вправо и посмотрите на индикатор. Команды SmartPad временно отключены. Жесты Windows продолжают работать.
-3. Нажмите **Esc** и повторите движение на рабочем столе. Чтобы остановить курсор, поднимите палец. Для прокрутки проведите вдоль правого края.
-
-**Ctrl + Alt + F10** ставит SmartPad на паузу и возобновляет работу. **Ctrl + Alt + N** открывает NumPad для активного поля. **Ctrl + Alt + D** включает и снимает фиксацию перетаскивания, если функция разрешена в профиле. Чтобы закрыть программу перед обновлением, выберите «Выход» в меню значка у часов.
-
-Язык можно изменить в **«Главная» → «Общие настройки» → «Язык интерфейса»**. В режиме «Авто» SmartPad выбирает русский для русскоязычной Windows и английский в остальных случаях.
-
-Для работы нужны .NET Framework 4.8 и тачпад, передающий координаты касаний через Raw Input. Регулировка яркости зависит от встроенного дисплея. Для автопаузы с внешней мышью требуется Windows 11 24H2 или новее. Настройки хранятся на компьютере. SmartPad не записывает введённый текст и координаты касаний.
+</details>
 
 ---
 
-This repository distributes the Windows app, documentation and screenshots. Application source code is not included. **Choose the Windows ZIP under Releases** to get the executable.
+**[Download FiL SmartPad for Windows](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)** · [Release notes](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0) · [Report a problem](https://github.com/FiL-Design-Ai/FiL-SmartPad/issues/new)
 
-В репозитории опубликованы описание и снимки интерфейса. Исходный код приложения закрыт. **Для запуска скачайте ZIP с пометкой Windows в разделе Releases.**
+The Windows ZIP contains the app and two quick-start guides. GitHub’s “Source code” archives contain only the public documentation and images.
