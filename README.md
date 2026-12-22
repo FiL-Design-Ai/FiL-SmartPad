@@ -33,7 +33,11 @@
 
 **Watching a video?** The **Media** profile puts brightness on the left and volume on the right. Keep the floating widget nearby to pause SmartPad or switch profiles.
 
-<p align="center"><img src="docs/widget.png" width="360" alt="Floating widget with pause, pointer, scrolling and NumPad controls"></p>
+### The floating widget in action
+
+![Widen the scrolling strip, use the widget to change pointer speed, then pause and resume SmartPad](docs/interface-en.gif)
+
+<p align="center"><a href="docs/interface-en.gif">View full size</a> · 16 seconds · Roll the mouse wheel over the arrow to change pointer speed.</p>
 
 <details>
 <summary><strong>See the control panel and change the language</strong></summary>
