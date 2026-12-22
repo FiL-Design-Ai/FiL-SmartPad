@@ -1,5 +1,5 @@
 <p align="center">
-  <strong><a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip">Скачать для Windows</a></strong> &nbsp;·&nbsp; <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0">v1.1.0</a> &nbsp;·&nbsp; ZIP 15,5 МБ &nbsp;·&nbsp; <a href="../README.md">English</a>
+  <strong><a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip">Скачать для Windows</a></strong> · <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0">v1.1.0</a> · <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad#readme">English</a>
 </p>
 
 ![FiL SmartPad — управление тачпадом в Windows](cover.jpg)
@@ -12,7 +12,7 @@
 
 ## Первый запуск за минуту
 
-1. **[Скачайте ZIP для Windows](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, распакуйте и запустите `FiL-SmartPad.exe`. Установка и права администратора не нужны. У EXE нет цифровой подписи. [Сверить SHA-256 архива](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
+1. **[Скачайте ZIP (15,5 МБ)](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, распакуйте и запустите `FiL-SmartPad.exe`. Установка и права администратора не нужны. У EXE нет цифровой подписи. [Сверить SHA-256 архива](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
 2. Выберите профиль **«Одной рукой»** и нажмите **«Проверить жесты»**. Задержите палец в центре на **350 мс**, сдвиньте вправо примерно на пятую часть ширины тачпада и посмотрите на индикатор. Команды SmartPad временно отключены. Жесты Windows продолжают работать.
 3. Нажмите <kbd>Esc</kbd> и повторите движение на рабочем столе. Для прокрутки поднимите палец и начните новое касание **у правого края**. Слегка сдвиньте палец вниз и удерживайте. Отпустите, чтобы остановиться.
 
@@ -74,4 +74,4 @@ SmartPad работает без интернета. Профили и исто�
 
 **[Скачать FiL SmartPad для Windows](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)** · [О версии](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0) · [Сообщить о проблеме](https://github.com/FiL-Design-Ai/FiL-SmartPad/issues/new)
 
-В ZIP для Windows находятся приложение и две инструкции. В архивах GitHub с пометкой «Source code» находятся только описание и изображения.
+ZIP для Windows содержит приложение и две инструкции. В архивы GitHub с пометкой «Source code» входят только описание и изображения.

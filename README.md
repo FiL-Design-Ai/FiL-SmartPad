@@ -1,5 +1,5 @@
 <p align="center">
-  <strong><a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip">Download for Windows</a></strong> &nbsp;·&nbsp; <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0">v1.1.0</a> &nbsp;·&nbsp; ZIP 15.5 MB &nbsp;·&nbsp; <a href="docs/ru.md">Русский</a>
+  <strong><a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip">Download for Windows</a></strong> · <a href="https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0">v1.1.0</a> · <a href="docs/ru.md">Русский</a>
 </p>
 
 ![FiL SmartPad — touchpad control for Windows](docs/cover.jpg)
@@ -12,8 +12,8 @@
 
 ## Try it in a minute
 
-1. **[Download the Windows ZIP](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, extract it and run `FiL-SmartPad.exe`. No installation or administrator privileges needed. The executable is unsigned. [Check the ZIP’s SHA-256](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
-2. Choose **One-handed** and click **Test gestures**. Rest one finger near the center for **350 ms**, then slide it about a fifth of the way across the pad. Watch the direction indicator. SmartPad holds back its commands during the test. Windows gestures still work.
+1. **[Download the ZIP (15.5 MB)](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, extract it and run `FiL-SmartPad.exe`. No installation or administrator privileges needed. The executable is unsigned. [Check the ZIP’s SHA-256](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
+2. Choose **One-handed → Test gestures**. Hold for **350 ms** near the center, then slide right about a fifth of the pad’s width. Watch the indicator. SmartPad pauses its commands during the test. Windows gestures stay active.
 3. Press <kbd>Esc</kbd> and try it on the desktop. To scroll, lift your finger and start a new touch **on the right edge**. Slide down slightly and hold. Lift to stop.
 
 ## Set up the way you work
