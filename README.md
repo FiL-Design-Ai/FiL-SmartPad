@@ -10,6 +10,10 @@
   The pointer keeps moving until you lift your finger or return to the start.
 </p>
 
+![SmartPad moves the pointer, scrolls the sheet and enters 725 in cell C11](docs/demo-en.gif)
+
+<p align="center"><a href="docs/demo-en.gif">View animation</a> · 12 seconds · Simulated touches processed by SmartPad 1.1.0</p>
+
 ## Try it in a minute
 
 1. **[Download the ZIP (15.5 MB)](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, extract it and run `FiL-SmartPad.exe`. No installation or administrator privileges needed. The executable is unsigned. [Check the ZIP’s SHA-256](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).

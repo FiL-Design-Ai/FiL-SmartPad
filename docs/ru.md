@@ -10,6 +10,10 @@
   Чтобы остановить курсор, поднимите палец или верните его к исходной точке.
 </p>
 
+![За 12 секунд SmartPad перемещает курсор, прокручивает таблицу и вводит 725 в ячейку C11](demo-ru.gif)
+
+<p align="center"><a href="demo-ru.gif">Открыть анимацию</a> · 12 с · Тестовые касания обработаны движком SmartPad 1.1.0</p>
+
 ## Первый запуск за минуту
 
 1. **[Скачайте ZIP (15,5 МБ)](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/download/v1.1.0/FiL-SmartPad-1.1.0-Windows.zip)**, распакуйте и запустите `FiL-SmartPad.exe`. Установка и права администратора не нужны. У EXE нет цифровой подписи. [Сверить SHA-256 архива](https://github.com/FiL-Design-Ai/FiL-SmartPad/releases/tag/v1.1.0).
